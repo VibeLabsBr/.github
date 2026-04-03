@@ -81,10 +81,11 @@ Rotas principais:
 |------|----------|--------|
 | 0 — Alinhamento | Fechar contrato MVP, mapa de reuso do agent-studio | ✅ documentado |
 | 1 — App sem mock | `services/api.ts`, `types/`, auth persistida | pendente |
-| 2 — Customer baseline | login, JWT, perfil, planos, limites | ✅ scaffold feito |
+| 2 — Customer baseline | login, JWT, perfil, planos, limites | ✅ scaffold completo |
+| 2.5 — API Sprint 2 | fachada auth+me+plans+usage funcionando | ✅ implementado |
 | 3 — Media baseline | upload, presigned URL, metadados, storage | pendente |
 | 4 — AI baseline | reuso do agent-studio, jobs de imagem e copy | pendente |
-| 5 — App API | fachada `/app/*`, composição de respostas | pendente |
+| 5 — App API completa | sessions, jobs, composição | pendente |
 
 ---
 
@@ -112,8 +113,8 @@ O que **não** trazer como contrato do produto:
 | Repo | Stack | Status |
 |------|-------|--------|
 | studiosnap-app | React Native, Expo 54, TypeScript, Zustand | scaffold mockado |
-| studiosnap-api | Python, FastAPI | a implementar |
-| studiosnap-customer | Python 3.12, FastAPI, SQLAlchemy async, PostgreSQL | scaffold feito |
+| studiosnap-api | Python 3.12, FastAPI, httpx (porta 8011) | ✅ auth+me+plans+usage |
+| studiosnap-customer | Python 3.12, FastAPI, SQLAlchemy async, PostgreSQL (porta 8010) | ✅ scaffold completo |
 | studiosnap-media | Python, FastAPI, Cloudflare R2 | a implementar |
 | studiosnap-ai | Python, FastAPI, reusa agent-studio | a implementar |
 | studiosnap-admin | React/Next.js | previsto |
